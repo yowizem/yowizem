@@ -1,61 +1,28 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./header-light.svg">
-  <img alt="Kierby Ybrahim Mangayao — Backend, AI Engineering & Self-Hosted Infrastructure" src="./assets/header-dark.svg" width="100%">
+  <img alt="Kierby Ybrahim Mangayao — Backend, AI Engineering & Self-Hosted Infrastructure" src="./header-dark.svg" width="100%">
 </picture>
 
 Student focused on **backend architecture**, **AI-powered applications**, and **self-hosted infrastructure**. I build practical systems end-to-end — from APIs, databases, and hardware integrations to Linux server administration and automated deployment.
 
-### Focus Areas
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>AI Engineering</strong><br>
-      Building LLM-powered applications, Retrieval-Augmented Generation (RAG) pipelines, OpenAI File Search workflows, vector stores, and practical AI assistants.
-    </td>
-    <td width="50%" valign="top">
-      <strong>Backend &amp; System Design</strong><br>
-      Designing maintainable APIs, relational database schemas, business logic, biometric/hardware integrations, and reliable multi-component systems.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Self-Hosting &amp; DevOps</strong><br>
-      Running an Ubuntu home server, managing Linux environments, and deploying containerized apps with Coolify, Nixpacks, Traefik, and Cloudflare Tunnels.
-    </td>
-    <td width="50%" valign="top">
-      <strong>Full-Stack &amp; Mobile</strong><br>
-      Shipping responsive web apps with Laravel, Inertia.js, and Svelte alongside offline-first cross-platform mobile apps with React Native and Expo.
-    </td>
-  </tr>
-</table>
-
 ### Featured Work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>PILYO</strong> &nbsp;<code>In Development</code> · <code>Private</code><br><br>
-      Barbershop management platform combining online booking, queue management, biometric attendance, business analytics, and AI-powered customer support.<br><br>
-      <em>Engineering highlights:</em> Java-based fingerprint matching via <strong>HID DigitalPersona</strong> &amp; <strong>SourceAFIS</strong>; RAG-backed customer assistant.<br><br>
-      <code>Laravel</code> <code>Inertia.js</code> <code>Svelte</code> <code>Tailwind CSS</code> <code>shadcn/ui</code> <code>MySQL</code> <code>Java</code> <code>OpenAI API</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong>OctoMind</strong> &nbsp;<code>In Development</code> · <code>Private</code><br><br>
-      Offline-first student productivity and learning mobile application designed for fast, distraction-free daily study workflows without relying on constant connectivity.<br><br>
-      <em>Engineering highlights:</em> Local-first mobile state and cross-platform architecture built around everyday student workflows.<br><br>
-      <code>React Native</code> <code>Expo</code> <code>TypeScript</code>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <strong>Self-Hosted Infrastructure &amp; AI Lab</strong> &nbsp;<code>Active</code> · <code>Homelab</code><br><br>
-      Personal <strong>Ubuntu Server</strong> homelab running self-hosted apps, Git-driven deployments, and experimental RAG / LLM services exposed securely via reverse proxies and zero-trust tunneling.<br><br>
-      <code>Ubuntu Server</code> <code>Coolify</code> <code>Cloudflare Tunnel</code> <code>Traefik</code> <code>Nixpacks</code> <code>OpenAI File Search</code> <code>Vector Stores</code>
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./featured-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./featured-light.svg">
+  <img alt="Featured Work — PILYO, OctoMind, and Self-Hosted Infrastructure & AI Lab" src="./featured-dark.svg" width="100%">
+</picture>
+
+### Focus Areas
+
+![AI Engineering](https://img.shields.io/badge/01-AI%20Engineering-161B22?style=flat-square&labelColor=991B1B) &nbsp; LLM-powered applications, Retrieval-Augmented Generation (RAG), OpenAI File Search, vector stores, and practical AI assistants.
+
+![Backend & Systems](https://img.shields.io/badge/02-Backend%20%26%20Systems-161B22?style=flat-square&labelColor=991B1B) &nbsp; Maintainable APIs, relational database schemas, business logic, and biometric/hardware integrations.
+
+![Self-Hosting & DevOps](https://img.shields.io/badge/03-Self--Hosting%20%26%20DevOps-161B22?style=flat-square&labelColor=991B1B) &nbsp; Ubuntu home server administration, Coolify &amp; Nixpacks deployments, Traefik reverse proxying, and Cloudflare Tunnels.
+
+![Full-Stack & Mobile](https://img.shields.io/badge/04-Full--Stack%20%26%20Mobile-161B22?style=flat-square&labelColor=991B1B) &nbsp; Responsive web apps with Laravel, Inertia.js, and Svelte alongside offline-first mobile apps in React Native &amp; Expo.
 
 ### Tech Stack
 
@@ -74,7 +41,7 @@ Student focused on **backend architecture**, **AI-powered applications**, and **
 Open to software engineering internships, backend/AI projects, and technical collaboration.
 
 <!-- Replace with your real email address -->
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-your.email%40example.com-161B22?style=flat-square&labelColor=991B1B" alt="Email" /></a>
+<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-dev.kierby%40gmail.com-161B22?style=flat-square&labelColor=991B1B" alt="Email" /></a>
 <!-- Replace with your LinkedIn profile URL -->
-<a href="https://www.linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-in%2Fyour--handle-161B22?style=flat-square&labelColor=991B1B" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/kierby-ybrahim-468517440"><img src="https://img.shields.io/badge/LinkedIn-in%2Fyour--handle-161B22?style=flat-square&labelColor=991B1B" alt="LinkedIn" /></a>
 <a href="https://github.com/yowizem"><img src="https://img.shields.io/badge/GitHub-%40yowizem-161B22?style=flat-square&logo=github&logoColor=FFFFFF&labelColor=991B1B" alt="GitHub" /></a>
