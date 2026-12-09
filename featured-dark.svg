@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 416" width="900" height="416" role="img" aria-labelledby="featured-title-dark featured-desc-dark">
+  <title id="featured-title-dark">Featured Work — PILYO, OctoMind, and Self-Hosted Infrastructure</title>
+  <desc id="featured-desc-dark">Bento showcase of current projects and Ubuntu/Coolify deployment pipeline</desc>
+  <defs>
+    <linearGradient id="card-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131820" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <radialGradient id="card-glow-tl-dark" cx="0.15" cy="0.12" r="0.65">
+      <stop offset="0%" stop-color="#B91C1C" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="card-glow-br-dark" cx="0.86" cy="0.52" r="0.48">
+      <stop offset="0%" stop-color="#B91C1C" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="bento-dots-dark" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- ==================== CARD 1: PILYO ==================== -->
+  <g>
+    <rect x="2" y="2" width="441" height="236" rx="12" fill="url(#card-bg-dark)" stroke="#21262D" stroke-width="1" />
+    <rect x="2" y="2" width="441" height="236" rx="12" fill="url(#card-glow-tl-dark)" />
+    <rect x="24" y="2" width="64" height="2" rx="1" fill="#DC2626" />
+
+    <!-- Icon: biometric fingerprint arcs -->
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#161B22" stroke="#3B1D20" stroke-width="1" />
+    <g fill="none" stroke="#F87171" stroke-width="1.5" stroke-linecap="round">
+      <path d="M 33 43 C 33 36.5 36.2 33 40 33 C 43.8 33 47 36.5 47 43" />
+      <path d="M 36.5 46 C 36.5 39.5 38 36.5 40 36.5 C 42 36.5 43.5 39.5 43.5 46" />
+      <line x1="40" y1="40.5" x2="40" y2="47" />
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text x="66" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F0F6FC">PILYO</text>
+    <text x="66" y="53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8B949E">Barbershop Ops · Biometrics · AI</text>
+
+    <!-- Status Pills -->
+    <rect x="282" y="27" width="76" height="22" rx="11" fill="#271E10" stroke="#6B4A14" stroke-width="1" />
+    <circle cx="293" cy="38" r="2.8" fill="#F59E0B" />
+    <text x="302" y="41.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#FCD34D">Building</text>
+
+    <rect x="364" y="27" width="57" height="22" rx="11" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <text x="392.5" y="41.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#8B949E">Private</text>
+
+    <!-- Description -->
+    <text x="24" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#C9D1D9">End-to-end barbershop platform for online booking, live</text>
+    <text x="24" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#C9D1D9">queues, biometric attendance, analytics &amp; AI support.</text>
+
+    <!-- Engineering Highlight Inset -->
+    <rect x="24" y="116" width="397" height="50" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+    <rect x="32" y="124" width="2.5" height="34" rx="1.25" fill="#DC2626" />
+    <text x="44" y="135" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#F87171">ENGINEERING HIGHLIGHT</text>
+    <text x="44" y="153" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#C9D1D9">Java fingerprint matching (HID DigitalPersona + SourceAFIS) · RAG</text>
+
+    <!-- Stack Chips -->
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#C9D1D9">
+      <rect x="24" y="196" width="56" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="52" y="210.5" text-anchor="middle">Laravel</text>
+
+      <rect x="86" y="196" width="72" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="122" y="210.5" text-anchor="middle">Inertia.js</text>
+
+      <rect x="164" y="196" width="50" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="189" y="210.5" text-anchor="middle">Svelte</text>
+
+      <rect x="220" y="196" width="62" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="251" y="210.5" text-anchor="middle">Tailwind</text>
+
+      <rect x="288" y="196" width="48" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="312" y="210.5" text-anchor="middle">MySQL</text>
+
+      <rect x="342" y="196" width="74" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="379" y="210.5" text-anchor="middle">Java · RAG</text>
+    </g>
+  </g>
+
+  <!-- ==================== CARD 2: OCTOMIND ==================== -->
+  <g>
+    <rect x="457" y="2" width="441" height="236" rx="12" fill="url(#card-bg-dark)" stroke="#21262D" stroke-width="1" />
+    <rect x="479" y="2" width="64" height="2" rx="1" fill="#DC2626" />
+
+    <!-- Icon: offline-first mobile device -->
+    <rect x="479" y="24" width="32" height="32" rx="8" fill="#161B22" stroke="#3B1D20" stroke-width="1" />
+    <g fill="none" stroke="#F87171" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="489" y="31" width="12" height="18" rx="2" />
+      <path d="M 496 36 L 493.5 40 H 496.5 L 494 44" />
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text x="521" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F0F6FC">OctoMind</text>
+    <text x="521" y="53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8B949E">Offline-First Student App</text>
+
+    <!-- Status Pills -->
+    <rect x="737" y="27" width="76" height="22" rx="11" fill="#271E10" stroke="#6B4A14" stroke-width="1" />
+    <circle cx="748" cy="38" r="2.8" fill="#F59E0B" />
+    <text x="757" y="41.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#FCD34D">Building</text>
+
+    <rect x="819" y="27" width="57" height="22" rx="11" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <text x="847.5" y="41.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#8B949E">Private</text>
+
+    <!-- Description -->
+    <text x="479" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#C9D1D9">Offline-first productivity and learning mobile app built</text>
+    <text x="479" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#C9D1D9">for fast, distraction-free daily study workflows.</text>
+
+    <!-- Engineering Highlight Inset -->
+    <rect x="479" y="116" width="397" height="50" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+    <rect x="487" y="124" width="2.5" height="34" rx="1.25" fill="#DC2626" />
+    <text x="499" y="135" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#F87171">ENGINEERING HIGHLIGHT</text>
+    <text x="499" y="153" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#C9D1D9">Local-first mobile architecture · Reliable offline study UX</text>
+
+    <!-- Stack Chips -->
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#C9D1D9">
+      <rect x="479" y="196" width="88" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="523" y="210.5" text-anchor="middle">React Native</text>
+
+      <rect x="573" y="196" width="44" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="595" y="210.5" text-anchor="middle">Expo</text>
+
+      <rect x="623" y="196" width="76" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="661" y="210.5" text-anchor="middle">TypeScript</text>
+
+      <rect x="705" y="196" width="94" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="752" y="210.5" text-anchor="middle">Offline-First</text>
+    </g>
+  </g>
+
+  <!-- ==================== CARD 3: HOMELAB & AI LAB ==================== -->
+  <g>
+    <rect x="2" y="252" width="896" height="162" rx="12" fill="url(#card-bg-dark)" stroke="#21262D" stroke-width="1" />
+    <rect x="456" y="260" width="432" height="146" rx="8" fill="url(#bento-dots-dark)" />
+    <rect x="2" y="252" width="896" height="162" rx="12" fill="url(#card-glow-br-dark)" />
+    <rect x="24" y="252" width="64" height="2" rx="1" fill="#DC2626" />
+
+    <!-- Icon: stacked server rack -->
+    <rect x="24" y="274" width="32" height="32" rx="8" fill="#161B22" stroke="#3B1D20" stroke-width="1" />
+    <g fill="none" stroke="#F87171" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="31" y="282" width="18" height="6.5" rx="1.5" />
+      <rect x="31" y="291.5" width="18" height="6.5" rx="1.5" />
+      <circle cx="34.5" cy="285.25" r="0.8" fill="#F87171" stroke="none" />
+      <circle cx="34.5" cy="294.75" r="0.8" fill="#F87171" stroke="none" />
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text x="66" y="288" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F0F6FC">Self-Hosted Infrastructure &amp; AI Lab</text>
+    <text x="66" y="303" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8B949E">Ubuntu Server · Git-Driven Deployments · RAG Sandbox</text>
+
+    <!-- Status Pills -->
+    <rect x="742" y="276" width="66" height="22" rx="11" fill="#0D2818" stroke="#166534" stroke-width="1" />
+    <circle cx="753" cy="287" r="2.8" fill="#22C55E" />
+    <text x="762" y="290.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#4ADE80">Active</text>
+
+    <rect x="814" y="276" width="62" height="22" rx="11" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <text x="845" y="290.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#8B949E">Homelab</text>
+
+    <!-- Left Description -->
+    <text x="24" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#C9D1D9">Personal Linux home server hosting containerized web apps</text>
+    <text x="24" y="348" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#C9D1D9">and RAG / OpenAI File Search experiments via zero-trust tunnels.</text>
+
+    <!-- Left Stack Chips -->
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#C9D1D9">
+      <rect x="24" y="374" width="54" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="51" y="388.5" text-anchor="middle">Ubuntu</text>
+
+      <rect x="84" y="374" width="56" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="112" y="388.5" text-anchor="middle">Coolify</text>
+
+      <rect x="146" y="374" width="56" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="174" y="388.5" text-anchor="middle">Traefik</text>
+
+      <rect x="208" y="374" width="74" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="245" y="388.5" text-anchor="middle">Cloudflare</text>
+
+      <rect x="288" y="374" width="64" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="320" y="388.5" text-anchor="middle">Nixpacks</text>
+
+      <rect x="358" y="374" width="64" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="390" y="388.5" text-anchor="middle">RAG / AI</text>
+    </g>
+
+    <!-- Right Mini Deployment Pipeline Panel -->
+    <rect x="456" y="314" width="420" height="82" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+    <text x="470" y="331" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1" fill="#8B949E">DEPLOYMENT PIPELINE  ·  UBUNTU HOMELAB</text>
+
+    <!-- Pipeline Arrows -->
+    <g stroke="#484F58" stroke-width="1.2" fill="#484F58">
+      <line x1="544" y1="362" x2="556" y2="362" />
+      <polygon points="556,359 561,362 556,365" stroke="none" />
+
+      <line x1="658" y1="362" x2="670" y2="362" />
+      <polygon points="670,359 675,362 670,365" stroke="none" />
+
+      <line x1="754" y1="362" x2="766" y2="362" />
+      <polygon points="766,359 771,362 766,365" stroke="none" />
+    </g>
+
+    <!-- Node 1: Git Push -->
+    <rect x="470" y="344" width="72" height="36" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <text x="506" y="359" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#E6EDF3">Git Push</text>
+    <text x="506" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#8B949E">main</text>
+
+    <!-- Node 2: Coolify (crimson accented) -->
+    <rect x="562" y="344" width="94" height="36" rx="6" fill="#161B22" stroke="#7F1D1D" stroke-width="1" />
+    <text x="609" y="359" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#F0F6FC">Coolify</text>
+    <text x="609" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#F87171">Nixpacks</text>
+
+    <!-- Node 3: Traefik -->
+    <rect x="676" y="344" width="76" height="36" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <text x="714" y="359" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#E6EDF3">Traefik</text>
+    <text x="714" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#8B949E">Proxy</text>
+
+    <!-- Node 4: Cloudflare -->
+    <rect x="772" y="344" width="90" height="36" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <circle cx="783" cy="355.5" r="2.2" fill="#22C55E" />
+    <text x="821" y="359" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#E6EDF3">Cloudflare</text>
+    <text x="817" y="372" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#8B949E">Tunnel</text>
+  </g>
+</svg>
