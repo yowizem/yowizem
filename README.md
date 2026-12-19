@@ -37,9 +37,11 @@ I’m Kierby, a student looking for a **software engineering internship**. I bui
 
 ## Skills
 
-| Area | Technologies |
-| --- | --- |
-| **Backend & data** | `PHP` `Laravel` `Java` `SQL` `MySQL` |
-| **Web & mobile** | `TypeScript` `JavaScript` `Svelte` `Inertia.js` `React Native` `Expo` |
-| **AI** | `OpenAI API` `File Search` `vector stores` `retrieval-augmented generation (RAG)` |
-| **Infrastructure** | `Linux` `Git` `Coolify` `Nixpacks` `Traefik` `Cloudflare Tunnel` |
+<p>
+<picture>
+  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/skills-mobile-dark.svg">
+  <source media="(max-width: 650px)" srcset="./assets/skills-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
+  <img src="./assets/skills-light.svg" width="100%" alt="Technical skills: Backend &amp; data (PHP, Laravel, Java, SQL, MySQL); Web &amp; mobile (TypeScript, JavaScript, Svelte, Inertia.js, React Native, Expo); AI (OpenAI API, File Search, Vector Stores, Retrieval-Augmented Generation / RAG); Infrastructure (Linux, Git, Coolify, Nixpacks, Traefik, Cloudflare Tunnel).">
+</picture>
+</p>
