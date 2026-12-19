@@ -7,29 +7,24 @@
 </picture>
 </p>
 
-I’m Kierby, a student focused on **backend engineering**. I build APIs, integrate hardware, and deploy apps on my own Linux server.
+**[dev.kierby@gmail.com](mailto:dev.kierby@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/kierby-ybrahim-468517440) · [GitHub](https://github.com/yowizem)
 
-[dev.kierby@gmail.com](mailto:dev.kierby@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kierby-ybrahim-468517440) · [GitHub](https://github.com/yowizem)
+## `01` About me
 
-## Selected work
+I’m Kierby, a student looking for a **software engineering internship**. I build APIs, connect hardware to web apps, and deploy those apps on my own Linux server.
 
-### <img src="./pilyo.svg" width="24" height="24" align="absmiddle" alt=""> PILYO · Barbershop operations
+## `02` Featured projects
 
-PILYO brings bookings, live queues, and staff attendance into one app. For staff check-ins, I’m using **Java and SourceAFIS** to match fingerprints from an HID DigitalPersona reader.
+### <img src="./pilyo.svg" width="24" height="24" align="absmiddle" alt=""> PILYO · Barbershop management
+
+I’m building **fingerprint check-in** for barbershop staff. I use Java and SourceAFIS to match scans from an HID DigitalPersona reader. PILYO also manages bookings and live queues.
 
 `Laravel` `MySQL` `Java` `Svelte` `Inertia.js`<br>
 *Private · In development*
 
-### <img src="./octomind.svg" width="24" height="24" align="absmiddle" alt=""> OctoMind · Offline study app
+### <img src="./home.svg" width="24" height="24" align="absmiddle" alt=""> Homelab · Deployment and AI
 
-I’m designing OctoMind to keep study materials **on the device** so students can start a session offline or keep working when the connection drops.
-
-`React Native` `Expo` `TypeScript`<br>
-*Private · In development*
-
-### <img src="./home.svg" width="24" height="24" align="absmiddle" alt=""> Homelab · Infrastructure and AI
-
-I use Coolify to deploy containerized apps on **Ubuntu Server** at home. In the same lab, I test how AI assistants retrieve relevant passages from documents with OpenAI File Search.
+When I push to `main`, **Coolify** builds and deploys my apps on Ubuntu Server. I also use the lab to test how well OpenAI File Search retrieves relevant passages from documents.
 
 <picture>
   <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./homelab-mobile-dark.svg">
@@ -38,10 +33,19 @@ I use Coolify to deploy containerized apps on **Ubuntu Server** at home. In the 
   <img src="./homelab-light.svg" width="100%" alt="A push to main triggers a Coolify deployment with Nixpacks. Web requests reach the apps on Ubuntu through Cloudflare Tunnel and Traefik.">
 </picture>
 
-## Technical skills
+### <img src="./octomind.svg" width="24" height="24" align="absmiddle" alt=""> OctoMind · Offline study app
 
-- **Backend and data** · PHP, Laravel, Java, SQL, MySQL
-- **Web and mobile** · TypeScript, JavaScript, Svelte, React Native, Expo
-- **AI** · OpenAI API, File Search, vector stores, retrieval-augmented generation (RAG)
-- **Infrastructure** · Linux, Git, Coolify, Nixpacks, Traefik, Cloudflare Tunnel
+I’m designing OctoMind to **store study materials on the device** so students can start or continue a session without internet access.
+
+`React Native` `Expo` `TypeScript`<br>
+*Private · In development*
+
+## `03` Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| **Backend & data** | PHP, Laravel, Java, SQL, MySQL |
+| **Web & mobile** | TypeScript, JavaScript, Svelte, Inertia.js, React Native, Expo |
+| **AI** | OpenAI API, File Search, vector stores, retrieval-augmented generation (RAG) |
+| **Infrastructure** | Linux, Git, Coolify, Nixpacks, Traefik, Cloudflare Tunnel |
 

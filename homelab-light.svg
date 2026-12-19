@@ -1,49 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="228" viewBox="0 0 960 228" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
   <title id="title">How my homelab works</title>
-  <desc id="desc">I deploy web apps on Ubuntu through Git and Coolify with Nixpacks. Incoming requests reach the apps through Cloudflare Tunnel and Traefik.</desc>
-  <defs>
-    <marker id="arrow" orient="auto" refX="5" refY="4" markerWidth="8" markerHeight="8"><path d="M1 1 5 4 1 7" stroke="#bf1335" stroke-linecap="round" fill="none" stroke-width="1.4"/></marker>
-    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#50586a" opacity=".15"/></pattern>
-  </defs>
-  <rect x="1" y="1" width="958" height="226" rx="16" stroke="#dadde6" fill="#f7f8fb"/>
-  <rect x="1" y="1" width="958" height="226" rx="16" fill="url(#dots)"/>
-  <text x="77" y="68" text-anchor="middle" fill="#bf1335" font-size="15" font-weight="700" font-family="Consolas,monospace" letter-spacing="2">DEPLOY</text><text x="77" y="170" text-anchor="middle" fill="#bf1335" font-size="15" font-weight="700" font-family="Consolas,monospace" letter-spacing="2">REQUESTS</text>
-  <g fill="none" stroke="#bf1335" stroke-width="2" marker-end="url(#arrow)">
-    <path d="M353 63h56"/>
-    <path d="M353 165h56"/>
-    <path d="M629 63h33q12 0 12 12v10q0 12 12 12h28"/>
-    <path d="M629 165h33q12 0 12-12v-10q0-12 12-12h28"/>
+  <desc id="desc">A push to main triggers a Nixpacks build in Coolify. Requests reach the apps on Ubuntu Server through Cloudflare Tunnel and Traefik.</desc>
+  <rect x="1" y="1" width="998" height="228" rx="16" fill="#f6fbff" stroke="#c6dbe6" stroke-width="1.5"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="bold" letter-spacing="1.8" fill="#00768e" text-anchor="middle">
+    <text x="78" y="68">DEPLOY</text>
+    <text x="78" y="174">REQUESTS</text>
   </g>
-  <g font-family="Arial,Helvetica,sans-serif">
-  <g transform="translate(152 25)">
-    <rect width="200" height="76" rx="11" fill="#ffffff" stroke="#dadde6" stroke-width="1.4"/>
-    <g transform="translate(17 25) scale(1.1)" stroke="#bf1335" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3v12M9 11c5.5 0 9-1.5 9-5"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="4" r="2.7"/></g>
-    <text x="57" y="34" font-weight="700" font-size="19" fill="#161b28">Git push</text>
-    <text x="57" y="56" font-size="16" fill="#50586a">main branch</text>
+  <g fill="none" stroke="#00768e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M385 62h41m-8-7 8 7-8 7M385 168h41m-8-7 8 7-8 7"/>
+    <path d="M661 62h27q10 0 10 10v16q0 10 10 10h28m-8-7 8 7-8 7"/>
+    <path d="M661 168h27q10 0 10-10v-16q0-10 10-10h28m-8-7 8 7-8 7"/>
   </g>
-  <g transform="translate(418 25)">
-    <rect width="210" height="76" rx="11" fill="#ffffff" stroke="#dadde6" stroke-width="1.4"/>
-    <g transform="translate(17 25) scale(1.1)" stroke="#bf1335" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></g>
-    <text x="57" y="34" font-weight="700" font-size="19" fill="#161b28">Coolify</text>
-    <text x="57" y="56" font-size="16" fill="#50586a">Nixpacks build</text>
-  </g>
-  <g transform="translate(152 127)">
-    <rect width="200" height="76" rx="11" fill="#ffffff" stroke="#dadde6" stroke-width="1.4"/>
-    <g transform="translate(17 25) scale(1.1)" stroke="#bf1335" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M6.5 18a5 5 0 0 1-1-9.9A7 7 0 0 1 19 10a4 4 0 0 1-.5 8Z"/></g>
-    <text x="57" y="34" font-weight="700" font-size="19" fill="#161b28">Cloudflare</text>
-    <text x="57" y="56" font-size="16" fill="#50586a">Tunnel</text>
-  </g>
-  <g transform="translate(418 127)">
-    <rect width="210" height="76" rx="11" fill="#ffffff" stroke="#dadde6" stroke-width="1.4"/>
-    <g transform="translate(17 25) scale(1.1)" stroke="#bf1335" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 7h17l-4-4M21 17H4l4 4M3 12h18"/></g>
-    <text x="57" y="34" font-weight="700" font-size="19" fill="#161b28">Traefik</text>
-    <text x="57" y="56" font-size="16" fill="#50586a">Reverse proxy</text>
-  </g>
-  <g transform="translate(722 76)">
-    <rect width="208" height="76" rx="11" fill="#fff0f2" stroke="#bf1335" stroke-width="1.4"/>
-    <g transform="translate(17 25) scale(1.1)" stroke="#bf1335" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.5M6 17.5h.5M15 6.5h3M15 17.5h3"/></g>
-    <text x="57" y="34" font-weight="700" font-size="19" fill="#161b28">Web apps</text>
-    <text x="57" y="56" font-size="16" fill="#50586a">Ubuntu Server</text>
-  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(156 24)">
+      <rect width="228" height="76" rx="12" fill="#ffffff" stroke="#c6dbe6" stroke-width="1.5"/>
+      <g transform="translate(18 26) scale(1.1)" stroke="#00768e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 7v10m2-5c8 0 10-1 10-5"/><circle cx="6" cy="4" r="2.6"/><circle cx="18" cy="4" r="2.6"/><circle cx="6" cy="20" r="2.6"/>
+      </g>
+      <text x="60" y="34" font-size="22" font-weight="bold" fill="#0e2237">Git push</text>
+      <text x="60" y="58" font-size="18" fill="#354e64">main branch</text>
+    </g>
+    <g transform="translate(432 24)">
+      <rect width="228" height="76" rx="12" fill="#ffffff" stroke="#c6dbe6" stroke-width="1.5"/>
+      <g transform="translate(18 26) scale(1.1)" stroke="#00768e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 7 12 2l10 5v11l-10 5-10-5ZM2 7l10 5 10-5M12 12v11M7 4.5l10 5"/>
+      </g>
+      <text x="60" y="34" font-size="22" font-weight="bold" fill="#0e2237">Coolify</text>
+      <text x="60" y="58" font-size="18" fill="#354e64">Nixpacks build</text>
+    </g>
+    <g transform="translate(156 130)">
+      <rect width="228" height="76" rx="12" fill="#ffffff" stroke="#c6dbe6" stroke-width="1.5"/>
+      <g transform="translate(18 26) scale(1.1)" stroke="#00768e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 19a5 5 0 0 1-.9-9.9 7 7 0 0 1 13.6 1.8A4 4 0 0 1 19 19Z"/>
+      </g>
+      <text x="60" y="34" font-size="22" font-weight="bold" fill="#0e2237">Cloudflare</text>
+      <text x="60" y="58" font-size="18" fill="#354e64">Tunnel</text>
+    </g>
+    <g transform="translate(432 130)">
+      <rect width="228" height="76" rx="12" fill="#ffffff" stroke="#c6dbe6" stroke-width="1.5"/>
+      <g transform="translate(18 26) scale(1.1)" stroke="#00768e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 12h4c5 0 5-7 10-7h6m-4-4 4 4-4 4M6 12c5 0 5 7 10 7h6m-4-4 4 4-4 4"/>
+      </g>
+      <text x="60" y="34" font-size="22" font-weight="bold" fill="#0e2237">Traefik</text>
+      <text x="60" y="58" font-size="18" fill="#354e64">Reverse proxy</text>
+    </g>
+    <g transform="translate(742 77)">
+      <rect width="228" height="76" rx="12" fill="#dcf7fc" stroke="#00768e" stroke-width="1.5"/>
+      <g transform="translate(18 26) scale(1.1)" stroke="#00768e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1" y="2" width="22" height="8" rx="2"/><rect x="1" y="14" width="22" height="8" rx="2"/><path d="M5 6h1m0 12H5M15 6h4m-4 12h4"/>
+      </g>
+      <text x="60" y="34" font-size="22" font-weight="bold" fill="#0e2237">Web apps</text>
+      <text x="60" y="58" font-size="18" fill="#354e64">Ubuntu Server</text>
+    </g>
   </g>
 </svg>
