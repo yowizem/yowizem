@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="560" viewBox="0 0 560 560" role="img" aria-labelledby="title desc">
+  <title id="title">Homelab deployment and AI architecture</title>
+  <desc id="desc">A push to main triggers a Nixpacks build in Coolify. Requests reach the apps on Ubuntu Server through Cloudflare Tunnel and Traefik.</desc>
+  <rect x="0.5" y="0.5" width="559" height="559" rx="12"
+        fill="#ffffff" stroke="#e4e4e7" stroke-width="1"/>
+
+  <!-- Header -->
+  <rect x="22.5" y="22.5" width="35" height="35" rx="8"
+        fill="#fafafa" stroke="#e4e4e7" stroke-width="1"/>
+  <g transform="translate(31 31) scale(0.7500)" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></g>
+  <text x="71" y="37.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="600"
+        letter-spacing="-0.25" fill="#09090b">Homelab</text>
+  <text x="71" y="55.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400"
+        fill="#52525b">Deployment and AI</text>
+  <g transform="translate(444 28)">
+    <rect x="0.5" y="0.5" width="93" height="23" rx="12"
+          fill="#ffffff" stroke="#e4e4e7" stroke-width="1"/>
+    <text x="47.0" y="16" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500"
+          fill="#52525b" text-anchor="middle">Self-hosted</text>
+  </g>
+  <text x="22" y="94" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#3f3f46">When I push to <tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#09090b">main</tspan>, Coolify builds and deploys my</text>
+  <text x="22" y="118" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#3f3f46">apps on Ubuntu Server. I also use the lab to test how</text>
+  <text x="22" y="142" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#3f3f46">well OpenAI File Search retrieves passages from docs.</text>
+
+  <!-- Divider -->
+  <line x1="22" y1="168" x2="538" y2="168" stroke="#e4e4e7" stroke-width="1"/>
+
+  <!-- Lane labels -->
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" letter-spacing="1.4" fill="#71717a" text-anchor="middle">
+    <text x="146.0" y="216">DEPLOY</text>
+    <text x="414.0" y="216">REQUESTS</text>
+  </g>
+
+  <!-- Vertical + converging connectors -->
+  <g fill="none" stroke="#a1a1aa" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M146.0 316 V338"/>
+    <path d="M141.0 332 L146.0 338 L151.0 332"/>
+    <path d="M414.0 316 V338"/>
+    <path d="M409.0 332 L414.0 338 L419.0 332"/>
+
+    <path d="M146.0 424 V431 Q146.0 438 156.0 438 H225.8 Q235.8 438 235.8 446 V450"/>
+    <path d="M230.8 444 L235.8 450 L240.8 444"/>
+
+    <path d="M414.0 424 V431 Q414.0 438 404.0 438 H334.2 Q324.2 438 324.2 446 V450"/>
+    <path d="M319.2 444 L324.2 450 L329.2 444"/>
+  </g>
+
+  <!-- Nodes -->
+    <g transform="translate(22 236)">
+      <rect x="0.5" y="0.5" width="247" height="75" rx="10" fill="#fafafa" stroke="#e4e4e7" stroke-width="1"/>
+      <g transform="translate(16 27) scale(0.9167)" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></g>
+      <text x="50" y="33.0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.15" fill="#09090b">Git push</text>
+      <text x="50" y="51.0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#52525b">main branch</text>
+    </g>
+    <g transform="translate(22 344)">
+      <rect x="0.5" y="0.5" width="247" height="75" rx="10" fill="#fafafa" stroke="#e4e4e7" stroke-width="1"/>
+      <g transform="translate(16 27) scale(0.9167)" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></g>
+      <text x="50" y="33.0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.15" fill="#09090b">Coolify</text>
+      <text x="50" y="51.0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#52525b">Nixpacks build</text>
+    </g>
+    <g transform="translate(290 236)">
+      <rect x="0.5" y="0.5" width="247" height="75" rx="10" fill="#fafafa" stroke="#e4e4e7" stroke-width="1"/>
+      <g transform="translate(16 27) scale(0.9167)" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></g>
+      <text x="50" y="33.0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.15" fill="#09090b">Cloudflare</text>
+      <text x="50" y="51.0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#52525b">Tunnel</text>
+    </g>
+    <g transform="translate(290 344)">
+      <rect x="0.5" y="0.5" width="247" height="75" rx="10" fill="#fafafa" stroke="#e4e4e7" stroke-width="1"/>
+      <g transform="translate(16 27) scale(0.9167)" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4c5 0 5-7 10-7h6"/><path d="m18 1 4 4-4 4"/><path d="M6 12c5 0 5 7 10 7h6"/><path d="m18 15 4 4-4 4"/></g>
+      <text x="50" y="33.0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.15" fill="#09090b">Traefik</text>
+      <text x="50" y="51.0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#52525b">Reverse proxy</text>
+    </g>
+    <g transform="translate(142 456)">
+      <rect x="0.5" y="0.5" width="275" height="75" rx="10" fill="#f4f4f5" stroke="#18181b" stroke-width="1.5"/>
+      <g transform="translate(20 27) scale(0.9167)" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></g>
+      <text x="54" y="33.0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.15" fill="#09090b">Web apps</text>
+      <text x="54" y="51.0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#52525b">Ubuntu Server</text>
+    </g>
+</svg>

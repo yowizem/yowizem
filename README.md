@@ -1,51 +1,45 @@
 <p>
 <picture>
-  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./header-mobile-dark.svg">
-  <source media="(max-width: 650px)" srcset="./header-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
-  <img src="./header-light.svg" width="100%" alt="Kierby Ybrahim Mangayao (@yowizem). Backend engineering, AI applications and self-hosting. Open to software engineering internships.">
+  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/hero-mobile-dark.svg">
+  <source media="(max-width: 650px)" srcset="./assets/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Kierby Ybrahim Mangayao (@yowizem). Backend engineering, AI applications and self-hosting. Open to software engineering internships. Contact: dev.kierby@gmail.com.">
 </picture>
 </p>
 
-**[dev.kierby@gmail.com](mailto:dev.kierby@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/kierby-ybrahim-468517440) · [GitHub](https://github.com/yowizem)
+<p>
+  <a href="mailto:dev.kierby@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><img src="./assets/btn-email-light.svg" height="36" alt="Email me"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/kierby-ybrahim-468517440"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><img src="./assets/btn-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>&nbsp;&nbsp;<a href="https://github.com/yowizem"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><img src="./assets/btn-github-light.svg" height="36" alt="GitHub"></picture></a>
+</p>
 
-## `01` About me
+## About
 
 I’m Kierby, a student looking for a **software engineering internship**. I build APIs, connect hardware to web apps, and deploy those apps on my own Linux server.
 
-## `02` Featured projects
+## Featured
 
-### <img src="./pilyo.svg" width="24" height="24" align="absmiddle" alt=""> PILYO · Barbershop management
-
-I’m building **fingerprint check-in** for barbershop staff. I use Java and SourceAFIS to match scans from an HID DigitalPersona reader. PILYO also manages bookings and live queues.
-
-`Laravel` `MySQL` `Java` `Svelte` `Inertia.js`<br>
-*Private · In development*
-
-### <img src="./home.svg" width="24" height="24" align="absmiddle" alt=""> Homelab · Deployment and AI
-
-When I push to `main`, **Coolify** builds and deploys my apps on Ubuntu Server. I also use the lab to test how well OpenAI File Search retrieves relevant passages from documents.
-
+<p>
 <picture>
-  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./homelab-mobile-dark.svg">
-  <source media="(max-width: 650px)" srcset="./homelab-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./homelab-dark.svg">
-  <img src="./homelab-light.svg" width="100%" alt="A push to main triggers a Coolify deployment with Nixpacks. Web requests reach the apps on Ubuntu through Cloudflare Tunnel and Traefik.">
+  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/featured-mobile-dark.svg">
+  <source media="(max-width: 650px)" srcset="./assets/featured-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/featured-dark.svg">
+  <img src="./assets/featured-light.svg" width="100%" alt="Featured projects: PILYO barbershop management (Laravel, MySQL, Java, Svelte, Inertia.js) and OctoMind offline study app (React Native, Expo, TypeScript).">
 </picture>
+</p>
 
-### <img src="./octomind.svg" width="24" height="24" align="absmiddle" alt=""> OctoMind · Offline study app
+<p>
+<picture>
+  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/homelab-mobile-dark.svg">
+  <source media="(max-width: 650px)" srcset="./assets/homelab-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/homelab-dark.svg">
+  <img src="./assets/homelab-light.svg" width="100%" alt="Homelab deployment and AI architecture. A push to main triggers a Nixpacks build in Coolify. Requests reach the apps on Ubuntu Server through Cloudflare Tunnel and Traefik.">
+</picture>
+</p>
 
-I’m designing OctoMind to **store study materials on the device** so students can start or continue a session without internet access.
-
-`React Native` `Expo` `TypeScript`<br>
-*Private · In development*
-
-## `03` Technical skills
+## Skills
 
 | Area | Technologies |
 | --- | --- |
-| **Backend & data** | PHP, Laravel, Java, SQL, MySQL |
-| **Web & mobile** | TypeScript, JavaScript, Svelte, Inertia.js, React Native, Expo |
-| **AI** | OpenAI API, File Search, vector stores, retrieval-augmented generation (RAG) |
-| **Infrastructure** | Linux, Git, Coolify, Nixpacks, Traefik, Cloudflare Tunnel |
-
+| **Backend & data** | `PHP` `Laravel` `Java` `SQL` `MySQL` |
+| **Web & mobile** | `TypeScript` `JavaScript` `Svelte` `Inertia.js` `React Native` `Expo` |
+| **AI** | `OpenAI API` `File Search` `vector stores` `retrieval-augmented generation (RAG)` |
+| **Infrastructure** | `Linux` `Git` `Coolify` `Nixpacks` `Traefik` `Cloudflare Tunnel` |
